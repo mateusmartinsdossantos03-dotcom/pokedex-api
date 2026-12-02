@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Pokédex API</title>
+  <style>
+    body { font-family: Arial, sans-serif; text-align: center; background: #f4f4f9; padding: 20px; }
+    .card { background: white; max-width: 300px; margin: 20px auto; padding: 20px; border-radius: 12px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); }
+    img { width: 150px; height: 150px; }
+    input, button { padding: 10px; font-size: 16px; border-radius: 6px; border: 1px solid #ccc; }
+    button { background: #ef5350; color: white; border: none; cursor: pointer; }
+  </style>
+</head>
+<body>
+  <h1>Pokédex</h1>
+  <input type="text" id="busca" placeholder="Nome ou número (ex: pikachu)">
+  <button onclick="buscarPokemon()">Buscar</button>
+
+  <div class="card" id="resultado">
+    <p>Digite o nome ou número de um Pokémon acima!</p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
